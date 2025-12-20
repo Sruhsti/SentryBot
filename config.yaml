@@ -1,0 +1,13 @@
+targets:
+  - url: "google.com"
+    expected_status: 200
+    ssl_min_days: 30
+  - url: "https://github.com"
+    expected_status: 200
+    ssl_min_days: 14
+  - url: "https://httpstat.us/404"
+    expected_status: 404
+
+interval_seconds: 60
+request_timeout: 10
+

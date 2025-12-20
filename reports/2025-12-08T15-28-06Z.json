@@ -1,0 +1,18 @@
+{
+  "run_at": "2025-12-08T15:28:06Z",
+  "targets_checked": 3,
+  "failures": [
+    {
+      "url": "google.com",
+      "reason": "Unreachable"
+    },
+    {
+      "url": "https://github.com",
+      "reason": "Unreachable"
+    },
+    {
+      "url": "https://httpstat.us/404",
+      "reason": "Unreachable"
+    }
+  ]
+}

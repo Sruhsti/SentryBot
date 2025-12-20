@@ -1,0 +1,14 @@
+{
+  "run_at": "2025-12-08T15:34:00Z",
+  "targets_checked": 3,
+  "failures": [
+    {
+      "url": "https://httpstat.us/404",
+      "reason": "Unreachable"
+    },
+    {
+      "url": "https://httpstat.us/404",
+      "reason": "SSL expires in 0 days (< 30)"
+    }
+  ]
+}
